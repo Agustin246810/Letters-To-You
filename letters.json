@@ -1,0 +1,39 @@
+[
+  {
+    "week": "02",
+    "date": "fsafsaf",
+    "title": "fasfasfas",
+    "subtitle": "",
+    "cover": "",
+    "recap": "fasfasfasf",
+    "moments": [],
+    "reminded": "",
+    "thought": "",
+    "song": "fsafsafas",
+    "songUrl": "https://open.spotify.com/track/35ttE4t8lQZA2vuCYDg4G7",
+    "secret": ""
+  },
+  {
+    "week": "01",
+    "date": "December 21 — December 27, 2026",
+    "title": "The streets I grew up on",
+    "subtitle": "A little piece of home, and a little piece of my week.",
+    "cover": "",
+    "recap": "This is your first weekly letter. Replace this sample with a few lines about what you did, where you went, and the little things that made this week yours.",
+    "moments": [
+      {
+        "image": "",
+        "caption": "A little moment from this week."
+      },
+      {
+        "image": "",
+        "caption": "Another memory I wanted to keep."
+      }
+    ],
+    "reminded": "I came across something today that made me wish you were here to see it too.",
+    "thought": "I wonder what you would have said if you had been here with me today.",
+    "song": "Add a song that reminded you of her",
+    "songUrl": "",
+    "secret": "A tiny secret message, just for you. ♥"
+  }
+]

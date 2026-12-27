@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#171116">
+  <title>Letters to you — Frandory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar"><a class="brand" href="#home">letters <span>to you.</span></a><span class="top-note">A little piece of my life, every week.</span></header>
+  <main id="home">
+    <section class="intro">
+      <p class="eyebrow">A COLLECTION OF LITTLE MEMORIES</p><h1>Letters <em>to you.</em></h1>
+      <p class="intro-copy">Even when we're not in the same place,<br>I'd still like to share my days with you.</p>
+      <div class="signature">from your <strong>Frandory</strong> <span>♥</span></div>
+      <a class="discover" href="#letters">EXPLORE THE LETTERS <span>↓</span></a>
+    </section>
+    <section class="latest-section" id="letters">
+      <div class="section-heading"><div><p class="eyebrow">THE MOST RECENT CHAPTER</p><h2>From my week, <em>to you.</em></h2></div><span class="issue-count" id="issue-count">01 / 01</span></div>
+      <article class="letter-card" id="letter-card" aria-live="polite"><p class="loading">Loading little memories...</p></article>
+    </section>
+    <section class="archive-section"><p class="eyebrow">A LITTLE TIME CAPSULE</p><h2>Our little <em>archive.</em></h2><p class="archive-copy">Every week, another page. Every page, a little memory.</p><div class="archive-list" id="archive-list"></div></section>
+    <footer><span>MADE WITH LOVE BY FRANDORY</span><span class="footer-heart">♥</span></footer>
+  </main>
+  <button class="music-button" id="music-button" type="button" aria-label="Play music">♫ <span>music</span></button>
+  <audio id="background-audio" loop></audio><script src="letters-data.js"></script><script src="script.js"></script>
+</body></html>
